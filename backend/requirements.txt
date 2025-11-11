@@ -1,7 +1,7 @@
 fastapi
 uvicorn # for running locally
 python-dotenv
-pinecone-client
+pinecone
 openai
 redis
 pydantic
