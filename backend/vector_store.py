@@ -11,7 +11,7 @@ from config import settings
 class VectorStore:
     def __init__(self):
         _pc = pinecone.Pinecone(api_key=settings.PINECONE_API_KEY)
-        self.index = _pc.Index("council-transcripts")
+        self.index = _pc.Index("council-transcripts-v2")
         self.model = SentenceTransformer('all-MiniLM-L6-v2')
 
 
